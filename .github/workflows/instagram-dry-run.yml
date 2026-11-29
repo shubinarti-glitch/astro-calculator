@@ -6,11 +6,12 @@ on:
 permissions: {}
 
 jobs:
-  check-account:
+  publish-taurus:
     runs-on: ubuntu-24.04
-    timeout-minutes: 2
+    timeout-minutes: 4
+    if: github.run_attempt == 1
     steps:
-      - name: Verify Instagram account
+      - name: Publish the approved Taurus meme
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
         run: |
@@ -19,6 +20,8 @@ jobs:
           import os
           import urllib.error
           import urllib.request
+          import urllib.parse
+          import time
 
           token = os.environ.get("INSTAGRAM_ACCESS_TOKEN")
           if not token:
@@ -38,5 +41,49 @@ jobs:
 
           if account.get("username") != "astrosmap.ru":
               raise SystemExit("The token did not identify the expected Instagram account.")
-          print("Instagram API confirmed @astrosmap.ru.")
+          account_id = str(account["user_id"])
+          if not account_id.isdecimal():
+              raise SystemExit("Invalid Instagram account ID.")
+
+          def graph(path, fields=None):
+              data = urllib.parse.urlencode(fields).encode() if fields is not None else None
+              req = urllib.request.Request(
+                  f"https://graph.instagram.com/v24.0/{path}",
+                  data=data, headers={"Authorization": f"Bearer {token}"},
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as error:
+                  try:
+                      details = json.load(error).get("error", {})
+                  except ValueError:
+                      details = {}
+                  raise SystemExit(
+                      f"Instagram HTTP {error.code}, API code {details.get('code')}, "
+                      f"subcode {details.get('error_subcode')}."
+                  ) from None
+              except (OSError, ValueError):
+                  raise SystemExit("Instagram response unavailable. Check before retrying.") from None
+
+          url = (
+              "https://raw.githubusercontent.com/shubinarti-glitch/astro-calculator/"
+              "1651553bf4b4889bfa3f35264d2d59599f151f84/frontend/media/"
+              "memes-light/101-2026-11-29-taurus-daily/c1.jpg"
+          )
+          container = graph(f"{account_id}/media", {"image_url": url})["id"]
+          for attempt in range(8):
+              status = graph(f"{container}?fields=status_code")["status_code"]
+              if status == "FINISHED":
+                  break
+              if status in {"ERROR", "EXPIRED"}:
+                  raise SystemExit(f"Instagram media processing: {status}.")
+              time.sleep(5)
+          else:
+              raise SystemExit("Instagram media processing timed out.")
+
+          media_id = graph(f"{account_id}/media_publish", {"creation_id": container})["id"]
+          print(f"Published Instagram media ID: {media_id}", flush=True)
+          media = graph(f"{media_id}?fields=permalink")
+          print(f"Instagram permalink: {media['permalink']}")
           PY
