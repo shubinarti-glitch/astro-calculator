@@ -1,0 +1,30 @@
+name: Instagram media dry run
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out validator
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - name: Check out Instagram media
+        uses: actions/checkout@v4
+        with:
+          ref: artemis-media
+          path: instagram-media
+          persist-credentials: false
+          sparse-checkout: |
+            frontend/media/astro/event-2026-12-selena-white-moon
+            frontend/media/astro/event-2026-12-lilith-black-moon
+      - name: Install media inspection tools
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Validate four posts
+        run: python3 scripts/validate_instagram_sample.py instagram-media/frontend/media/astro
