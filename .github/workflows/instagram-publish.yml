@@ -3,6 +3,8 @@ name: Instagram scheduled publisher
 on:
   schedule:
     - cron: '30 12 30 11 *'
+    - cron: '0 3 30 11 *'
+    - cron: '0 3 * 12 *'
   workflow_dispatch:
 
 permissions:
