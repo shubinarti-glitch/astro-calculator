@@ -3,28 +3,40 @@ name: Instagram media dry run
 on:
   workflow_dispatch:
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
-  validate:
+  check-account:
     runs-on: ubuntu-24.04
+    timeout-minutes: 2
     steps:
-      - name: Check out validator
-        uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-          sparse-checkout: scripts
-      - name: Check out Instagram media
-        uses: actions/checkout@v4
-        with:
-          ref: artemis-media
-          path: instagram-media
-          persist-credentials: false
-          sparse-checkout: |
-            frontend/media/astro/event-2026-12-selena-white-moon
-            frontend/media/astro/event-2026-12-lilith-black-moon
-      - name: Install media inspection tools
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - name: Validate four posts
-        run: python3 scripts/validate_instagram_sample.py instagram-media/frontend/media/astro
+      - name: Verify Instagram account
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.error
+          import urllib.request
+
+          token = os.environ.get("INSTAGRAM_ACCESS_TOKEN")
+          if not token:
+              raise SystemExit("INSTAGRAM_ACCESS_TOKEN is missing.")
+
+          request = urllib.request.Request(
+              "https://graph.instagram.com/v24.0/me?fields=user_id,username",
+              headers={"Authorization": f"Bearer {token}"},
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=20) as response:
+                  account = json.load(response)
+          except urllib.error.HTTPError as error:
+              raise SystemExit(f"Instagram API returned HTTP {error.code}.") from None
+          except (OSError, ValueError):
+              raise SystemExit("Could not read the Instagram API response.") from None
+
+          if account.get("username") != "astrosmap.ru":
+              raise SystemExit("The token did not identify the expected Instagram account.")
+          print("Instagram API confirmed @astrosmap.ru.")
+          PY
