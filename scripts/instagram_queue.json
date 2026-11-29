@@ -12,7 +12,7 @@
     },
     {
       "key": "astro/forecast-2026-12-approved-style/11-aquarius",
-      "at": "2026-11-30T18:30:00+07:00",
+      "at": "2026-11-30T12:00:00+07:00",
       "kind": "carousel",
       "assets": [
         "frontend/media/astro/forecast-2026-12-approved-style/11-aquarius/c1.jpg",
@@ -25,17 +25,8 @@
       "caption": "frontend/media/forecast-reels-psalmus-december-2026/11-aquarius/caption.txt"
     },
     {
-      "key": "weekly-zodiac-reels/2026-11-30",
-      "at": "2026-11-30T19:30:00+07:00",
-      "kind": "reel",
-      "assets": [
-        "frontend/media/weekly-zodiac-reels/2026-11-30/reel.mp4"
-      ],
-      "caption": "frontend/media/weekly-zodiac-reels/2026-11-30/caption.txt"
-    },
-    {
       "key": "astro/forecast-2026-12-approved-style/12-pisces",
-      "at": "2026-11-30T20:30:00+07:00",
+      "at": "2026-11-30T13:00:00+07:00",
       "kind": "carousel",
       "assets": [
         "frontend/media/astro/forecast-2026-12-approved-style/12-pisces/c1.jpg",
@@ -47,6 +38,15 @@
       ],
       "caption": "frontend/media/forecast-reels-psalmus-december-2026/12-pisces/caption.txt",
       "after": "astro/forecast-2026-12-approved-style/11-aquarius"
+    },
+    {
+      "key": "weekly-zodiac-reels/2026-11-30",
+      "at": "2026-11-30T19:30:00+07:00",
+      "kind": "reel",
+      "assets": [
+        "frontend/media/weekly-zodiac-reels/2026-11-30/reel.mp4"
+      ],
+      "caption": "frontend/media/weekly-zodiac-reels/2026-11-30/caption.txt"
     },
     {
       "key": "memes-light/103-2026-12-01-cancer-daily",
@@ -391,6 +391,20 @@
       "caption": null
     },
     {
+      "key": "astro/event-2026-12-winter-solstice",
+      "at": "2026-12-20T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-winter-solstice/c1.jpg",
+        "frontend/media/astro/event-2026-12-winter-solstice/c2.jpg",
+        "frontend/media/astro/event-2026-12-winter-solstice/c3.jpg",
+        "frontend/media/astro/event-2026-12-winter-solstice/c4.jpg",
+        "frontend/media/astro/event-2026-12-winter-solstice/c5.jpg",
+        "frontend/media/astro/event-2026-12-winter-solstice/c6.jpg"
+      ],
+      "caption": "frontend/media/astro/event-2026-12-winter-solstice/caption-carousel.txt"
+    },
+    {
       "key": "astro/lunar-2026-12-21",
       "at": "2026-12-20T20:00:00+07:00",
       "kind": "carousel",
@@ -459,20 +473,6 @@
         "frontend/media/astro/event-2026-12-sun-capricorn/c6.jpg"
       ],
       "caption": null
-    },
-    {
-      "key": "astro/event-2026-12-winter-solstice",
-      "at": "2026-12-21T18:30:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/event-2026-12-winter-solstice/c1.jpg",
-        "frontend/media/astro/event-2026-12-winter-solstice/c2.jpg",
-        "frontend/media/astro/event-2026-12-winter-solstice/c3.jpg",
-        "frontend/media/astro/event-2026-12-winter-solstice/c4.jpg",
-        "frontend/media/astro/event-2026-12-winter-solstice/c5.jpg",
-        "frontend/media/astro/event-2026-12-winter-solstice/c6.jpg"
-      ],
-      "caption": "frontend/media/astro/event-2026-12-winter-solstice/caption-carousel.txt"
     },
     {
       "key": "memes-light/124-2026-12-22-aries-daily",
