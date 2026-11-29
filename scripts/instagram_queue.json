@@ -58,20 +58,6 @@
       "caption": null
     },
     {
-      "key": "astro/event-2026-12-selena-white-moon",
-      "at": "2026-12-01T17:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/event-2026-12-selena-white-moon/c1.jpg",
-        "frontend/media/astro/event-2026-12-selena-white-moon/c2.jpg",
-        "frontend/media/astro/event-2026-12-selena-white-moon/c3.jpg",
-        "frontend/media/astro/event-2026-12-selena-white-moon/c4.jpg",
-        "frontend/media/astro/event-2026-12-selena-white-moon/c5.jpg",
-        "frontend/media/astro/event-2026-12-selena-white-moon/c6.jpg"
-      ],
-      "caption": "frontend/media/astro/event-2026-12-selena-white-moon/caption-carousel.txt"
-    },
-    {
       "key": "memes-light/104-2026-12-02-leo-daily",
       "at": "2026-12-02T10:00:00+07:00",
       "kind": "image",
@@ -79,20 +65,6 @@
         "frontend/media/memes-light/104-2026-12-02-leo-daily/c1.jpg"
       ],
       "caption": null
-    },
-    {
-      "key": "astro/event-2026-12-lilith-black-moon",
-      "at": "2026-12-02T17:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c1.jpg",
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c2.jpg",
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c3.jpg",
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c4.jpg",
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c5.jpg",
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c6.jpg"
-      ],
-      "caption": "frontend/media/astro/event-2026-12-lilith-black-moon/caption-carousel.txt"
     },
     {
       "key": "memes-light/105-2026-12-03-virgo-daily",
@@ -389,20 +361,6 @@
         "frontend/media/forecast-2027/01-aries/annual/c8.jpg"
       ],
       "caption": null
-    },
-    {
-      "key": "astro/event-2026-12-winter-solstice",
-      "at": "2026-12-20T17:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/event-2026-12-winter-solstice/c1.jpg",
-        "frontend/media/astro/event-2026-12-winter-solstice/c2.jpg",
-        "frontend/media/astro/event-2026-12-winter-solstice/c3.jpg",
-        "frontend/media/astro/event-2026-12-winter-solstice/c4.jpg",
-        "frontend/media/astro/event-2026-12-winter-solstice/c5.jpg",
-        "frontend/media/astro/event-2026-12-winter-solstice/c6.jpg"
-      ],
-      "caption": "frontend/media/astro/event-2026-12-winter-solstice/caption-carousel.txt"
     },
     {
       "key": "astro/lunar-2026-12-21",
