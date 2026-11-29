@@ -110,6 +110,11 @@ def main():
     failed = False
     for post in due:
         key = post["key"]
+        predecessor = post.get("after")
+        if predecessor and state.get(predecessor, {}).get("status") != "published":
+            print(f"{key}: waiting for {predecessor}.", flush=True)
+            failed = True
+            continue
         try:
             container = prepare(post, base, account_id, token)
         except (RuntimeError, OSError, ValueError, KeyError) as exc:
