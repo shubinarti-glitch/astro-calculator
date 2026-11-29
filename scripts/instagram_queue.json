@@ -47,6 +47,20 @@
       "caption": null
     },
     {
+      "key": "astro/event-2026-12-venus-scorpio",
+      "at": "2026-12-03T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-venus-scorpio/c1.jpg",
+        "frontend/media/astro/event-2026-12-venus-scorpio/c2.jpg",
+        "frontend/media/astro/event-2026-12-venus-scorpio/c3.jpg",
+        "frontend/media/astro/event-2026-12-venus-scorpio/c4.jpg",
+        "frontend/media/astro/event-2026-12-venus-scorpio/c5.jpg",
+        "frontend/media/astro/event-2026-12-venus-scorpio/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/106-2026-12-04-libra-daily",
       "at": "2026-12-04T10:00:00+07:00",
       "kind": "image",
@@ -65,11 +79,42 @@
       "caption": null
     },
     {
+      "key": "astro/event-2026-12-mercury-sagittarius",
+      "at": "2026-12-05T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-mercury-sagittarius/c1.jpg",
+        "frontend/media/astro/event-2026-12-mercury-sagittarius/c2.jpg",
+        "frontend/media/astro/event-2026-12-mercury-sagittarius/c3.jpg",
+        "frontend/media/astro/event-2026-12-mercury-sagittarius/c4.jpg",
+        "frontend/media/astro/event-2026-12-mercury-sagittarius/c5.jpg",
+        "frontend/media/astro/event-2026-12-mercury-sagittarius/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/108-2026-12-06-sagittarius-daily",
       "at": "2026-12-06T10:00:00+07:00",
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/108-2026-12-06-sagittarius-daily/c1.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/lunar-2026-12-07",
+      "at": "2026-12-06T20:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/lunar-2026-12-07/c1.jpg",
+        "frontend/media/astro/lunar-2026-12-07/c2.jpg",
+        "frontend/media/astro/lunar-2026-12-07/c3.jpg",
+        "frontend/media/astro/lunar-2026-12-07/c4.jpg",
+        "frontend/media/astro/lunar-2026-12-07/c5.jpg",
+        "frontend/media/astro/lunar-2026-12-07/c6.jpg",
+        "frontend/media/astro/lunar-2026-12-07/c7.jpg",
+        "frontend/media/astro/lunar-2026-12-07/c8.jpg",
+        "frontend/media/astro/lunar-2026-12-07/c9.jpg"
       ],
       "caption": null
     },
@@ -92,6 +137,20 @@
       "caption": null
     },
     {
+      "key": "astro/event-2026-12-newmoon-sagittarius",
+      "at": "2026-12-08T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c1.jpg",
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c2.jpg",
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c3.jpg",
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c4.jpg",
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c5.jpg",
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/111-2026-12-09-pisces-daily",
       "at": "2026-12-09T10:00:00+07:00",
       "kind": "image",
@@ -106,6 +165,20 @@
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/112-2026-12-10-aries-daily/c1.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/event-2026-12-saturn-direct",
+      "at": "2026-12-10T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-saturn-direct/c1.jpg",
+        "frontend/media/astro/event-2026-12-saturn-direct/c2.jpg",
+        "frontend/media/astro/event-2026-12-saturn-direct/c3.jpg",
+        "frontend/media/astro/event-2026-12-saturn-direct/c4.jpg",
+        "frontend/media/astro/event-2026-12-saturn-direct/c5.jpg",
+        "frontend/media/astro/event-2026-12-saturn-direct/c6.jpg"
       ],
       "caption": null
     },
@@ -128,11 +201,42 @@
       "caption": null
     },
     {
+      "key": "astro/event-2026-12-neptune-jupiter-stations",
+      "at": "2026-12-12T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-neptune-jupiter-stations/c1.jpg",
+        "frontend/media/astro/event-2026-12-neptune-jupiter-stations/c2.jpg",
+        "frontend/media/astro/event-2026-12-neptune-jupiter-stations/c3.jpg",
+        "frontend/media/astro/event-2026-12-neptune-jupiter-stations/c4.jpg",
+        "frontend/media/astro/event-2026-12-neptune-jupiter-stations/c5.jpg",
+        "frontend/media/astro/event-2026-12-neptune-jupiter-stations/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/115-2026-12-13-cancer-daily",
       "at": "2026-12-13T10:00:00+07:00",
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/115-2026-12-13-cancer-daily/c1.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/lunar-2026-12-14",
+      "at": "2026-12-13T20:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/lunar-2026-12-14/c1.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c2.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c3.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c4.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c5.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c6.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c7.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c8.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c9.jpg"
       ],
       "caption": null
     },
@@ -200,11 +304,102 @@
       "caption": null
     },
     {
+      "key": "forecast-2027/01-aries/monthly",
+      "at": "2026-12-20T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/01-aries/monthly/c1.jpg",
+        "frontend/media/forecast-2027/01-aries/monthly/c2.jpg",
+        "frontend/media/forecast-2027/01-aries/monthly/c3.jpg",
+        "frontend/media/forecast-2027/01-aries/monthly/c4.jpg",
+        "frontend/media/forecast-2027/01-aries/monthly/c5.jpg",
+        "frontend/media/forecast-2027/01-aries/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/01-aries/annual",
+      "at": "2026-12-20T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/01-aries/annual/c1.jpg",
+        "frontend/media/forecast-2027/01-aries/annual/c2.jpg",
+        "frontend/media/forecast-2027/01-aries/annual/c3.jpg",
+        "frontend/media/forecast-2027/01-aries/annual/c4.jpg",
+        "frontend/media/forecast-2027/01-aries/annual/c5.jpg",
+        "frontend/media/forecast-2027/01-aries/annual/c6.jpg",
+        "frontend/media/forecast-2027/01-aries/annual/c7.jpg",
+        "frontend/media/forecast-2027/01-aries/annual/c8.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/lunar-2026-12-21",
+      "at": "2026-12-20T20:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/lunar-2026-12-21/c1.jpg",
+        "frontend/media/astro/lunar-2026-12-21/c2.jpg",
+        "frontend/media/astro/lunar-2026-12-21/c3.jpg",
+        "frontend/media/astro/lunar-2026-12-21/c4.jpg",
+        "frontend/media/astro/lunar-2026-12-21/c5.jpg",
+        "frontend/media/astro/lunar-2026-12-21/c6.jpg",
+        "frontend/media/astro/lunar-2026-12-21/c7.jpg",
+        "frontend/media/astro/lunar-2026-12-21/c8.jpg",
+        "frontend/media/astro/lunar-2026-12-21/c9.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/123-2026-12-21-pisces-daily",
       "at": "2026-12-21T10:00:00+07:00",
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/123-2026-12-21-pisces-daily/c1.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/02-taurus/monthly",
+      "at": "2026-12-21T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/02-taurus/monthly/c1.jpg",
+        "frontend/media/forecast-2027/02-taurus/monthly/c2.jpg",
+        "frontend/media/forecast-2027/02-taurus/monthly/c3.jpg",
+        "frontend/media/forecast-2027/02-taurus/monthly/c4.jpg",
+        "frontend/media/forecast-2027/02-taurus/monthly/c5.jpg",
+        "frontend/media/forecast-2027/02-taurus/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/02-taurus/annual",
+      "at": "2026-12-21T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/02-taurus/annual/c1.jpg",
+        "frontend/media/forecast-2027/02-taurus/annual/c2.jpg",
+        "frontend/media/forecast-2027/02-taurus/annual/c3.jpg",
+        "frontend/media/forecast-2027/02-taurus/annual/c4.jpg",
+        "frontend/media/forecast-2027/02-taurus/annual/c5.jpg",
+        "frontend/media/forecast-2027/02-taurus/annual/c6.jpg",
+        "frontend/media/forecast-2027/02-taurus/annual/c7.jpg",
+        "frontend/media/forecast-2027/02-taurus/annual/c8.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/event-2026-12-sun-capricorn",
+      "at": "2026-12-21T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-sun-capricorn/c1.jpg",
+        "frontend/media/astro/event-2026-12-sun-capricorn/c2.jpg",
+        "frontend/media/astro/event-2026-12-sun-capricorn/c3.jpg",
+        "frontend/media/astro/event-2026-12-sun-capricorn/c4.jpg",
+        "frontend/media/astro/event-2026-12-sun-capricorn/c5.jpg",
+        "frontend/media/astro/event-2026-12-sun-capricorn/c6.jpg"
       ],
       "caption": null
     },
@@ -218,11 +413,100 @@
       "caption": null
     },
     {
+      "key": "forecast-2027/03-gemini/monthly",
+      "at": "2026-12-22T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/03-gemini/monthly/c1.jpg",
+        "frontend/media/forecast-2027/03-gemini/monthly/c2.jpg",
+        "frontend/media/forecast-2027/03-gemini/monthly/c3.jpg",
+        "frontend/media/forecast-2027/03-gemini/monthly/c4.jpg",
+        "frontend/media/forecast-2027/03-gemini/monthly/c5.jpg",
+        "frontend/media/forecast-2027/03-gemini/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/03-gemini/annual",
+      "at": "2026-12-22T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/03-gemini/annual/c1.jpg",
+        "frontend/media/forecast-2027/03-gemini/annual/c2.jpg",
+        "frontend/media/forecast-2027/03-gemini/annual/c3.jpg",
+        "frontend/media/forecast-2027/03-gemini/annual/c4.jpg",
+        "frontend/media/forecast-2027/03-gemini/annual/c5.jpg",
+        "frontend/media/forecast-2027/03-gemini/annual/c6.jpg",
+        "frontend/media/forecast-2027/03-gemini/annual/c7.jpg",
+        "frontend/media/forecast-2027/03-gemini/annual/c8.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/125-2026-12-23-taurus-daily",
       "at": "2026-12-23T10:00:00+07:00",
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/125-2026-12-23-taurus-daily/c1.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "signs/10-capricorn",
+      "at": "2026-12-23T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/signs/10-capricorn/c1.jpg",
+        "frontend/media/signs/10-capricorn/c2.jpg",
+        "frontend/media/signs/10-capricorn/c3.jpg",
+        "frontend/media/signs/10-capricorn/c4.jpg",
+        "frontend/media/signs/10-capricorn/c5.jpg",
+        "frontend/media/signs/10-capricorn/c6.jpg",
+        "frontend/media/signs/10-capricorn/c7.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/04-cancer/monthly",
+      "at": "2026-12-23T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/04-cancer/monthly/c1.jpg",
+        "frontend/media/forecast-2027/04-cancer/monthly/c2.jpg",
+        "frontend/media/forecast-2027/04-cancer/monthly/c3.jpg",
+        "frontend/media/forecast-2027/04-cancer/monthly/c4.jpg",
+        "frontend/media/forecast-2027/04-cancer/monthly/c5.jpg",
+        "frontend/media/forecast-2027/04-cancer/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/04-cancer/annual",
+      "at": "2026-12-23T14:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/04-cancer/annual/c1.jpg",
+        "frontend/media/forecast-2027/04-cancer/annual/c2.jpg",
+        "frontend/media/forecast-2027/04-cancer/annual/c3.jpg",
+        "frontend/media/forecast-2027/04-cancer/annual/c4.jpg",
+        "frontend/media/forecast-2027/04-cancer/annual/c5.jpg",
+        "frontend/media/forecast-2027/04-cancer/annual/c6.jpg",
+        "frontend/media/forecast-2027/04-cancer/annual/c7.jpg",
+        "frontend/media/forecast-2027/04-cancer/annual/c8.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/event-2026-12-fullmoon-cancer",
+      "at": "2026-12-23T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-fullmoon-cancer/c1.jpg",
+        "frontend/media/astro/event-2026-12-fullmoon-cancer/c2.jpg",
+        "frontend/media/astro/event-2026-12-fullmoon-cancer/c3.jpg",
+        "frontend/media/astro/event-2026-12-fullmoon-cancer/c4.jpg",
+        "frontend/media/astro/event-2026-12-fullmoon-cancer/c5.jpg",
+        "frontend/media/astro/event-2026-12-fullmoon-cancer/c6.jpg"
       ],
       "caption": null
     },
@@ -236,11 +520,85 @@
       "caption": null
     },
     {
+      "key": "forecast-2027/05-leo/monthly",
+      "at": "2026-12-24T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/05-leo/monthly/c1.jpg",
+        "frontend/media/forecast-2027/05-leo/monthly/c2.jpg",
+        "frontend/media/forecast-2027/05-leo/monthly/c3.jpg",
+        "frontend/media/forecast-2027/05-leo/monthly/c4.jpg",
+        "frontend/media/forecast-2027/05-leo/monthly/c5.jpg",
+        "frontend/media/forecast-2027/05-leo/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/05-leo/annual",
+      "at": "2026-12-24T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/05-leo/annual/c1.jpg",
+        "frontend/media/forecast-2027/05-leo/annual/c2.jpg",
+        "frontend/media/forecast-2027/05-leo/annual/c3.jpg",
+        "frontend/media/forecast-2027/05-leo/annual/c4.jpg",
+        "frontend/media/forecast-2027/05-leo/annual/c5.jpg",
+        "frontend/media/forecast-2027/05-leo/annual/c6.jpg",
+        "frontend/media/forecast-2027/05-leo/annual/c7.jpg",
+        "frontend/media/forecast-2027/05-leo/annual/c8.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/127-2026-12-25-cancer-daily",
       "at": "2026-12-25T10:00:00+07:00",
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/127-2026-12-25-cancer-daily/c1.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/06-virgo/monthly",
+      "at": "2026-12-25T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/06-virgo/monthly/c1.jpg",
+        "frontend/media/forecast-2027/06-virgo/monthly/c2.jpg",
+        "frontend/media/forecast-2027/06-virgo/monthly/c3.jpg",
+        "frontend/media/forecast-2027/06-virgo/monthly/c4.jpg",
+        "frontend/media/forecast-2027/06-virgo/monthly/c5.jpg",
+        "frontend/media/forecast-2027/06-virgo/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/06-virgo/annual",
+      "at": "2026-12-25T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/06-virgo/annual/c1.jpg",
+        "frontend/media/forecast-2027/06-virgo/annual/c2.jpg",
+        "frontend/media/forecast-2027/06-virgo/annual/c3.jpg",
+        "frontend/media/forecast-2027/06-virgo/annual/c4.jpg",
+        "frontend/media/forecast-2027/06-virgo/annual/c5.jpg",
+        "frontend/media/forecast-2027/06-virgo/annual/c6.jpg",
+        "frontend/media/forecast-2027/06-virgo/annual/c7.jpg",
+        "frontend/media/forecast-2027/06-virgo/annual/c8.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/event-2026-12-mercury-capricorn",
+      "at": "2026-12-25T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-mercury-capricorn/c1.jpg",
+        "frontend/media/astro/event-2026-12-mercury-capricorn/c2.jpg",
+        "frontend/media/astro/event-2026-12-mercury-capricorn/c3.jpg",
+        "frontend/media/astro/event-2026-12-mercury-capricorn/c4.jpg",
+        "frontend/media/astro/event-2026-12-mercury-capricorn/c5.jpg",
+        "frontend/media/astro/event-2026-12-mercury-capricorn/c6.jpg"
       ],
       "caption": null
     },
@@ -254,11 +612,88 @@
       "caption": null
     },
     {
+      "key": "forecast-2027/07-libra/monthly",
+      "at": "2026-12-26T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/07-libra/monthly/c1.jpg",
+        "frontend/media/forecast-2027/07-libra/monthly/c2.jpg",
+        "frontend/media/forecast-2027/07-libra/monthly/c3.jpg",
+        "frontend/media/forecast-2027/07-libra/monthly/c4.jpg",
+        "frontend/media/forecast-2027/07-libra/monthly/c5.jpg",
+        "frontend/media/forecast-2027/07-libra/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/07-libra/annual",
+      "at": "2026-12-26T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/07-libra/annual/c1.jpg",
+        "frontend/media/forecast-2027/07-libra/annual/c2.jpg",
+        "frontend/media/forecast-2027/07-libra/annual/c3.jpg",
+        "frontend/media/forecast-2027/07-libra/annual/c4.jpg",
+        "frontend/media/forecast-2027/07-libra/annual/c5.jpg",
+        "frontend/media/forecast-2027/07-libra/annual/c6.jpg",
+        "frontend/media/forecast-2027/07-libra/annual/c7.jpg",
+        "frontend/media/forecast-2027/07-libra/annual/c8.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/129-2026-12-27-virgo-daily",
       "at": "2026-12-27T10:00:00+07:00",
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/129-2026-12-27-virgo-daily/c1.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/08-scorpio/monthly",
+      "at": "2026-12-27T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/08-scorpio/monthly/c1.jpg",
+        "frontend/media/forecast-2027/08-scorpio/monthly/c2.jpg",
+        "frontend/media/forecast-2027/08-scorpio/monthly/c3.jpg",
+        "frontend/media/forecast-2027/08-scorpio/monthly/c4.jpg",
+        "frontend/media/forecast-2027/08-scorpio/monthly/c5.jpg",
+        "frontend/media/forecast-2027/08-scorpio/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/08-scorpio/annual",
+      "at": "2026-12-27T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/08-scorpio/annual/c1.jpg",
+        "frontend/media/forecast-2027/08-scorpio/annual/c2.jpg",
+        "frontend/media/forecast-2027/08-scorpio/annual/c3.jpg",
+        "frontend/media/forecast-2027/08-scorpio/annual/c4.jpg",
+        "frontend/media/forecast-2027/08-scorpio/annual/c5.jpg",
+        "frontend/media/forecast-2027/08-scorpio/annual/c6.jpg",
+        "frontend/media/forecast-2027/08-scorpio/annual/c7.jpg",
+        "frontend/media/forecast-2027/08-scorpio/annual/c8.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/lunar-2026-12-28",
+      "at": "2026-12-27T20:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/lunar-2026-12-28/c1.jpg",
+        "frontend/media/astro/lunar-2026-12-28/c2.jpg",
+        "frontend/media/astro/lunar-2026-12-28/c3.jpg",
+        "frontend/media/astro/lunar-2026-12-28/c4.jpg",
+        "frontend/media/astro/lunar-2026-12-28/c5.jpg",
+        "frontend/media/astro/lunar-2026-12-28/c6.jpg",
+        "frontend/media/astro/lunar-2026-12-28/c7.jpg",
+        "frontend/media/astro/lunar-2026-12-28/c8.jpg",
+        "frontend/media/astro/lunar-2026-12-28/c9.jpg"
       ],
       "caption": null
     },
@@ -272,11 +707,71 @@
       "caption": null
     },
     {
+      "key": "forecast-2027/09-sagittarius/monthly",
+      "at": "2026-12-28T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/09-sagittarius/monthly/c1.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/monthly/c2.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/monthly/c3.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/monthly/c4.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/monthly/c5.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/09-sagittarius/annual",
+      "at": "2026-12-28T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/09-sagittarius/annual/c1.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/annual/c2.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/annual/c3.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/annual/c4.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/annual/c5.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/annual/c6.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/annual/c7.jpg",
+        "frontend/media/forecast-2027/09-sagittarius/annual/c8.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/131-2026-12-29-scorpio-daily",
       "at": "2026-12-29T10:00:00+07:00",
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/131-2026-12-29-scorpio-daily/c1.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/10-capricorn/monthly",
+      "at": "2026-12-29T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/10-capricorn/monthly/c1.jpg",
+        "frontend/media/forecast-2027/10-capricorn/monthly/c2.jpg",
+        "frontend/media/forecast-2027/10-capricorn/monthly/c3.jpg",
+        "frontend/media/forecast-2027/10-capricorn/monthly/c4.jpg",
+        "frontend/media/forecast-2027/10-capricorn/monthly/c5.jpg",
+        "frontend/media/forecast-2027/10-capricorn/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/10-capricorn/annual",
+      "at": "2026-12-29T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/10-capricorn/annual/c1.jpg",
+        "frontend/media/forecast-2027/10-capricorn/annual/c2.jpg",
+        "frontend/media/forecast-2027/10-capricorn/annual/c3.jpg",
+        "frontend/media/forecast-2027/10-capricorn/annual/c4.jpg",
+        "frontend/media/forecast-2027/10-capricorn/annual/c5.jpg",
+        "frontend/media/forecast-2027/10-capricorn/annual/c6.jpg",
+        "frontend/media/forecast-2027/10-capricorn/annual/c7.jpg",
+        "frontend/media/forecast-2027/10-capricorn/annual/c8.jpg"
       ],
       "caption": null
     },
@@ -290,11 +785,71 @@
       "caption": null
     },
     {
+      "key": "forecast-2027/11-aquarius/monthly",
+      "at": "2026-12-30T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/11-aquarius/monthly/c1.jpg",
+        "frontend/media/forecast-2027/11-aquarius/monthly/c2.jpg",
+        "frontend/media/forecast-2027/11-aquarius/monthly/c3.jpg",
+        "frontend/media/forecast-2027/11-aquarius/monthly/c4.jpg",
+        "frontend/media/forecast-2027/11-aquarius/monthly/c5.jpg",
+        "frontend/media/forecast-2027/11-aquarius/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/11-aquarius/annual",
+      "at": "2026-12-30T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/11-aquarius/annual/c1.jpg",
+        "frontend/media/forecast-2027/11-aquarius/annual/c2.jpg",
+        "frontend/media/forecast-2027/11-aquarius/annual/c3.jpg",
+        "frontend/media/forecast-2027/11-aquarius/annual/c4.jpg",
+        "frontend/media/forecast-2027/11-aquarius/annual/c5.jpg",
+        "frontend/media/forecast-2027/11-aquarius/annual/c6.jpg",
+        "frontend/media/forecast-2027/11-aquarius/annual/c7.jpg",
+        "frontend/media/forecast-2027/11-aquarius/annual/c8.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/133-2026-12-31-capricorn-daily",
       "at": "2026-12-31T10:00:00+07:00",
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/133-2026-12-31-capricorn-daily/c1.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/12-pisces/monthly",
+      "at": "2026-12-31T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/12-pisces/monthly/c1.jpg",
+        "frontend/media/forecast-2027/12-pisces/monthly/c2.jpg",
+        "frontend/media/forecast-2027/12-pisces/monthly/c3.jpg",
+        "frontend/media/forecast-2027/12-pisces/monthly/c4.jpg",
+        "frontend/media/forecast-2027/12-pisces/monthly/c5.jpg",
+        "frontend/media/forecast-2027/12-pisces/monthly/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "forecast-2027/12-pisces/annual",
+      "at": "2026-12-31T13:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/12-pisces/annual/c1.jpg",
+        "frontend/media/forecast-2027/12-pisces/annual/c2.jpg",
+        "frontend/media/forecast-2027/12-pisces/annual/c3.jpg",
+        "frontend/media/forecast-2027/12-pisces/annual/c4.jpg",
+        "frontend/media/forecast-2027/12-pisces/annual/c5.jpg",
+        "frontend/media/forecast-2027/12-pisces/annual/c6.jpg",
+        "frontend/media/forecast-2027/12-pisces/annual/c7.jpg",
+        "frontend/media/forecast-2027/12-pisces/annual/c8.jpg"
       ],
       "caption": null
     }
