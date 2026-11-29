@@ -1,0 +1,38 @@
+name: Instagram scheduled publisher
+
+on:
+  schedule:
+    - cron: '30 12 30 11 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-scheduled-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - name: Preview queue
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 scripts/publish_instagram_queue.py --preview
+      - name: Check out publication state
+        if: github.event_name == 'schedule'
+        uses: actions/checkout@v5
+        with:
+          ref: instagram-publication-state
+          path: instagram-state
+          sparse-checkout: scripts
+      - name: Publish due posts
+        if: github.event_name == 'schedule'
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: python3 scripts/publish_instagram_queue.py

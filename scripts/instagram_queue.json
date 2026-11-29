@@ -1,0 +1,14 @@
+{
+  "media_ref": "1651553bf4b4889bfa3f35264d2d59599f151f84",
+  "posts": [
+    {
+      "key": "weekly-zodiac-reels/2026-11-30",
+      "at": "2026-11-30T19:30:00+07:00",
+      "kind": "reel",
+      "assets": [
+        "frontend/media/weekly-zodiac-reels/2026-11-30/reel.mp4"
+      ],
+      "caption": "frontend/media/weekly-zodiac-reels/2026-11-30/caption.txt"
+    }
+  ]
+}
