@@ -316,20 +316,6 @@
       "caption": null
     },
     {
-      "key": "astro/event-2026-12-venus-scorpio",
-      "at": "2026-12-18T12:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/event-2026-12-venus-scorpio/c1.jpg",
-        "frontend/media/astro/event-2026-12-venus-scorpio/c2.jpg",
-        "frontend/media/astro/event-2026-12-venus-scorpio/c3.jpg",
-        "frontend/media/astro/event-2026-12-venus-scorpio/c4.jpg",
-        "frontend/media/astro/event-2026-12-venus-scorpio/c5.jpg",
-        "frontend/media/astro/event-2026-12-venus-scorpio/c6.jpg"
-      ],
-      "caption": null
-    },
-    {
       "key": "astro/event-2026-12-newmoon-sagittarius",
       "at": "2026-12-18T17:00:00+07:00",
       "kind": "carousel",
