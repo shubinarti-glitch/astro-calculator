@@ -1,5 +1,5 @@
 {
-  "media_ref": "962968701ad55c561a226f82f4d7954911e34250",
+  "media_ref": "3fa190e2fff6977bf90254b553a1d9ed518f763a",
   "posts": [
     {
       "key": "memes-light/102-2026-11-30-gemini-daily",
@@ -1147,7 +1147,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-01/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-01/caption-carousel.txt"
     },
     {
       "key": "memes-light/135-2027-01-02-pisces-daily",
@@ -1179,7 +1179,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-02/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-02/caption-carousel.txt"
     },
     {
       "key": "weekly-zodiac-reels/2027-01-04",
@@ -1206,7 +1206,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-03/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-03/caption-carousel.txt"
     },
     {
       "key": "lunars-2027/01-2027-01-04",
@@ -1241,7 +1241,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-04/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-04/caption-carousel.txt"
     },
     {
       "key": "memes-light/138-2027-01-05-gemini-daily",
@@ -1273,7 +1273,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-05/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-05/caption-carousel.txt"
     },
     {
       "key": "memes-light/139-2027-01-06-cancer-daily",
@@ -1319,7 +1319,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-06/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-06/caption-carousel.txt"
     },
     {
       "key": "memes-light/140-2027-01-07-leo-daily",
@@ -1337,7 +1337,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-07/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-07/caption-carousel.txt"
     },
     {
       "key": "memes-light/141-2027-01-08-virgo-daily",
@@ -1355,7 +1355,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-08/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-08/caption-carousel.txt"
     },
     {
       "key": "memes-light/142-2027-01-09-libra-daily",
@@ -1387,7 +1387,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-09/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-09/caption-carousel.txt"
     },
     {
       "key": "weekly-zodiac-reels/2027-01-11",
@@ -1414,7 +1414,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-10/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-10/caption-carousel.txt"
     },
     {
       "key": "lunars-2027/01-2027-01-11",
@@ -1449,7 +1449,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-11/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-11/caption-carousel.txt"
     },
     {
       "key": "memes-light/145-2027-01-12-capricorn-daily",
@@ -1481,7 +1481,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-12/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-12/caption-carousel.txt"
     },
     {
       "key": "memes-light/146-2027-01-13-aquarius-daily",
@@ -1499,7 +1499,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-13/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-13/caption-carousel.txt"
     },
     {
       "key": "memes-light/147-2027-01-14-pisces-daily",
@@ -1531,7 +1531,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-14/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-14/caption-carousel.txt"
     },
     {
       "key": "memes-light/148-2027-01-15-aries-daily",
@@ -1549,7 +1549,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-15/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-15/caption-carousel.txt"
     },
     {
       "key": "memes-light/149-2027-01-16-taurus-daily",
@@ -1567,7 +1567,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-16/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-16/caption-carousel.txt"
     },
     {
       "key": "weekly-zodiac-reels/2027-01-18",
@@ -1594,7 +1594,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-17/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-17/caption-carousel.txt"
     },
     {
       "key": "lunars-2027/01-2027-01-18",
@@ -1629,7 +1629,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-18/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-18/caption-carousel.txt"
     },
     {
       "key": "memes-light/152-2027-01-19-leo-daily",
@@ -1661,7 +1661,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-19/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-19/caption-carousel.txt"
     },
     {
       "key": "memes-light/153-2027-01-20-virgo-daily",
@@ -1702,7 +1702,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-20/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-20/caption-carousel.txt"
     },
     {
       "key": "memes-light/154-2027-01-21-libra-daily",
@@ -1771,7 +1771,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-21/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-21/caption-carousel.txt"
     },
     {
       "key": "memes-light/155-2027-01-22-scorpio-daily",
@@ -1827,7 +1827,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-22/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-22/caption-carousel.txt"
     },
     {
       "key": "memes-light/156-2027-01-23-sagittarius-daily",
@@ -1868,7 +1868,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-23/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-23/caption-carousel.txt"
     },
     {
       "key": "weekly-zodiac-reels/2027-01-25",
@@ -1918,7 +1918,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-24/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-24/caption-carousel.txt"
     },
     {
       "key": "lunars-2027/01-2027-01-25",
@@ -1976,7 +1976,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-25/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-25/caption-carousel.txt"
     },
     {
       "key": "memes-light/159-2027-01-26-pisces-daily",
@@ -2017,7 +2017,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-26/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-26/caption-carousel.txt"
     },
     {
       "key": "memes-light/160-2027-01-27-aries-daily",
@@ -2058,7 +2058,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-27/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-27/caption-carousel.txt"
     },
     {
       "key": "memes-light/161-2027-01-28-taurus-daily",
@@ -2099,7 +2099,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-28/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-28/caption-carousel.txt"
     },
     {
       "key": "memes-light/162-2027-01-29-gemini-daily",
@@ -2140,7 +2140,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-29/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-29/caption-carousel.txt"
     },
     {
       "key": "memes-light/163-2027-01-30-cancer-daily",
@@ -2181,7 +2181,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-30/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-30/caption-carousel.txt"
     },
     {
       "key": "memes-light/164-2027-01-31-leo-daily",
@@ -2222,7 +2222,7 @@
       "assets": [
         "frontend/media/astro-january-2027/2027-01-31/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro-january-2027/2027-01-31/caption-carousel.txt"
     },
     {
       "key": "lunars-2027/02-2027-02-01",
