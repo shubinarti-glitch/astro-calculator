@@ -1,5 +1,5 @@
 {
-  "media_ref": "1651553bf4b4889bfa3f35264d2d59599f151f84",
+  "media_ref": "962968701ad55c561a226f82f4d7954911e34250",
   "posts": [
     {
       "key": "memes-light/102-2026-11-30-gemini-daily",
@@ -276,7 +276,7 @@
       "assets": [
         "frontend/media/memes-light/119-2026-12-17-scorpio-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/119-2026-12-17-scorpio-daily/caption-carousel.txt"
     },
     {
       "key": "astro/event-2026-12-lilith-black-moon",
@@ -313,7 +313,7 @@
       "assets": [
         "frontend/media/memes-light/120-2026-12-18-sagittarius-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/120-2026-12-18-sagittarius-daily/caption-carousel.txt"
     },
     {
       "key": "astro/event-2026-12-newmoon-sagittarius",
@@ -327,7 +327,7 @@
         "frontend/media/astro/event-2026-12-newmoon-sagittarius/c5.jpg",
         "frontend/media/astro/event-2026-12-newmoon-sagittarius/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2026-12-newmoon-sagittarius/caption-carousel.txt"
     },
     {
       "key": "memes-light/121-2026-12-19-capricorn-daily",
@@ -336,7 +336,7 @@
       "assets": [
         "frontend/media/memes-light/121-2026-12-19-capricorn-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/121-2026-12-19-capricorn-daily/caption-carousel.txt"
     },
     {
       "key": "weekly-zodiac-reels/2026-12-21",
@@ -354,7 +354,7 @@
       "assets": [
         "frontend/media/memes-light/122-2026-12-20-aquarius-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/122-2026-12-20-aquarius-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/01-aries",
@@ -377,7 +377,7 @@
         "frontend/media/forecast-2027/01-aries/monthly/c5.jpg",
         "frontend/media/forecast-2027/01-aries/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/01-aries/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/01-aries/annual",
@@ -393,7 +393,7 @@
         "frontend/media/forecast-2027/01-aries/annual/c7.jpg",
         "frontend/media/forecast-2027/01-aries/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/01-aries/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/01-aries",
@@ -419,7 +419,7 @@
         "frontend/media/astro/lunar-2026-12-21/c8.jpg",
         "frontend/media/astro/lunar-2026-12-21/c9.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/lunar-2026-12-21/caption-carousel.txt"
     },
     {
       "key": "memes-light/123-2026-12-21-pisces-daily",
@@ -428,7 +428,7 @@
       "assets": [
         "frontend/media/memes-light/123-2026-12-21-pisces-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/123-2026-12-21-pisces-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/02-taurus",
@@ -451,7 +451,7 @@
         "frontend/media/forecast-2027/02-taurus/monthly/c5.jpg",
         "frontend/media/forecast-2027/02-taurus/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/02-taurus/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/02-taurus/annual",
@@ -467,7 +467,7 @@
         "frontend/media/forecast-2027/02-taurus/annual/c7.jpg",
         "frontend/media/forecast-2027/02-taurus/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/02-taurus/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/02-taurus",
@@ -490,7 +490,7 @@
         "frontend/media/astro/event-2026-12-sun-capricorn/c5.jpg",
         "frontend/media/astro/event-2026-12-sun-capricorn/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2026-12-sun-capricorn/caption-carousel.txt"
     },
     {
       "key": "memes-light/124-2026-12-22-aries-daily",
@@ -499,7 +499,7 @@
       "assets": [
         "frontend/media/memes-light/124-2026-12-22-aries-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/124-2026-12-22-aries-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/03-gemini",
@@ -522,7 +522,7 @@
         "frontend/media/forecast-2027/03-gemini/monthly/c5.jpg",
         "frontend/media/forecast-2027/03-gemini/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/03-gemini/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/03-gemini/annual",
@@ -538,7 +538,7 @@
         "frontend/media/forecast-2027/03-gemini/annual/c7.jpg",
         "frontend/media/forecast-2027/03-gemini/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/03-gemini/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/03-gemini",
@@ -556,7 +556,7 @@
       "assets": [
         "frontend/media/memes-light/125-2026-12-23-taurus-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/125-2026-12-23-taurus-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/04-cancer",
@@ -580,7 +580,7 @@
         "frontend/media/signs/10-capricorn/c6.jpg",
         "frontend/media/signs/10-capricorn/c7.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/signs/10-capricorn/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/04-cancer/monthly",
@@ -594,7 +594,7 @@
         "frontend/media/forecast-2027/04-cancer/monthly/c5.jpg",
         "frontend/media/forecast-2027/04-cancer/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/04-cancer/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/04-cancer/annual",
@@ -610,7 +610,7 @@
         "frontend/media/forecast-2027/04-cancer/annual/c7.jpg",
         "frontend/media/forecast-2027/04-cancer/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/04-cancer/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/04-cancer",
@@ -633,7 +633,7 @@
         "frontend/media/astro/event-2026-12-fullmoon-cancer/c5.jpg",
         "frontend/media/astro/event-2026-12-fullmoon-cancer/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2026-12-fullmoon-cancer/caption-carousel.txt"
     },
     {
       "key": "memes-light/126-2026-12-24-gemini-daily",
@@ -642,7 +642,7 @@
       "assets": [
         "frontend/media/memes-light/126-2026-12-24-gemini-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/126-2026-12-24-gemini-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/05-leo",
@@ -665,7 +665,7 @@
         "frontend/media/forecast-2027/05-leo/monthly/c5.jpg",
         "frontend/media/forecast-2027/05-leo/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/05-leo/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/05-leo/annual",
@@ -681,7 +681,7 @@
         "frontend/media/forecast-2027/05-leo/annual/c7.jpg",
         "frontend/media/forecast-2027/05-leo/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/05-leo/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/05-leo",
@@ -699,7 +699,7 @@
       "assets": [
         "frontend/media/memes-light/127-2026-12-25-cancer-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/127-2026-12-25-cancer-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/06-virgo",
@@ -722,7 +722,7 @@
         "frontend/media/forecast-2027/06-virgo/monthly/c5.jpg",
         "frontend/media/forecast-2027/06-virgo/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/06-virgo/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/06-virgo/annual",
@@ -738,7 +738,7 @@
         "frontend/media/forecast-2027/06-virgo/annual/c7.jpg",
         "frontend/media/forecast-2027/06-virgo/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/06-virgo/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/06-virgo",
@@ -761,7 +761,7 @@
         "frontend/media/astro/event-2026-12-mercury-capricorn/c5.jpg",
         "frontend/media/astro/event-2026-12-mercury-capricorn/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2026-12-mercury-capricorn/caption-carousel.txt"
     },
     {
       "key": "memes-light/128-2026-12-26-leo-daily",
@@ -770,7 +770,7 @@
       "assets": [
         "frontend/media/memes-light/128-2026-12-26-leo-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/128-2026-12-26-leo-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/07-libra",
@@ -793,7 +793,7 @@
         "frontend/media/forecast-2027/07-libra/monthly/c5.jpg",
         "frontend/media/forecast-2027/07-libra/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/07-libra/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/07-libra/annual",
@@ -809,7 +809,7 @@
         "frontend/media/forecast-2027/07-libra/annual/c7.jpg",
         "frontend/media/forecast-2027/07-libra/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/07-libra/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/07-libra",
@@ -836,7 +836,7 @@
       "assets": [
         "frontend/media/memes-light/129-2026-12-27-virgo-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/129-2026-12-27-virgo-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/08-scorpio",
@@ -859,7 +859,7 @@
         "frontend/media/forecast-2027/08-scorpio/monthly/c5.jpg",
         "frontend/media/forecast-2027/08-scorpio/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/08-scorpio/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/08-scorpio/annual",
@@ -875,7 +875,7 @@
         "frontend/media/forecast-2027/08-scorpio/annual/c7.jpg",
         "frontend/media/forecast-2027/08-scorpio/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/08-scorpio/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/08-scorpio",
@@ -901,7 +901,7 @@
         "frontend/media/astro/lunar-2026-12-28/c8.jpg",
         "frontend/media/astro/lunar-2026-12-28/c9.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/lunar-2026-12-28/caption-carousel.txt"
     },
     {
       "key": "memes-light/130-2026-12-28-libra-daily",
@@ -910,7 +910,7 @@
       "assets": [
         "frontend/media/memes-light/130-2026-12-28-libra-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/130-2026-12-28-libra-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/09-sagittarius",
@@ -933,7 +933,7 @@
         "frontend/media/forecast-2027/09-sagittarius/monthly/c5.jpg",
         "frontend/media/forecast-2027/09-sagittarius/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/09-sagittarius/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/09-sagittarius/annual",
@@ -949,7 +949,7 @@
         "frontend/media/forecast-2027/09-sagittarius/annual/c7.jpg",
         "frontend/media/forecast-2027/09-sagittarius/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/09-sagittarius/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/09-sagittarius",
@@ -967,7 +967,7 @@
       "assets": [
         "frontend/media/memes-light/131-2026-12-29-scorpio-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/131-2026-12-29-scorpio-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/10-capricorn",
@@ -990,7 +990,7 @@
         "frontend/media/forecast-2027/10-capricorn/monthly/c5.jpg",
         "frontend/media/forecast-2027/10-capricorn/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/10-capricorn/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/10-capricorn/annual",
@@ -1006,7 +1006,7 @@
         "frontend/media/forecast-2027/10-capricorn/annual/c7.jpg",
         "frontend/media/forecast-2027/10-capricorn/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/10-capricorn/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/10-capricorn",
@@ -1024,7 +1024,7 @@
       "assets": [
         "frontend/media/memes-light/132-2026-12-30-sagittarius-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/132-2026-12-30-sagittarius-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/11-aquarius",
@@ -1047,7 +1047,7 @@
         "frontend/media/forecast-2027/11-aquarius/monthly/c5.jpg",
         "frontend/media/forecast-2027/11-aquarius/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/11-aquarius/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/11-aquarius/annual",
@@ -1063,7 +1063,7 @@
         "frontend/media/forecast-2027/11-aquarius/annual/c7.jpg",
         "frontend/media/forecast-2027/11-aquarius/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/11-aquarius/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/11-aquarius",
@@ -1081,7 +1081,7 @@
       "assets": [
         "frontend/media/memes-light/133-2026-12-31-capricorn-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/133-2026-12-31-capricorn-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/january-2027/monthly/12-pisces",
@@ -1104,7 +1104,7 @@
         "frontend/media/forecast-2027/12-pisces/monthly/c5.jpg",
         "frontend/media/forecast-2027/12-pisces/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/12-pisces/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/12-pisces/annual",
@@ -1120,7 +1120,7 @@
         "frontend/media/forecast-2027/12-pisces/annual/c7.jpg",
         "frontend/media/forecast-2027/12-pisces/annual/c8.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027/12-pisces/annual/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/12-pisces",
@@ -1138,7 +1138,7 @@
       "assets": [
         "frontend/media/memes-light/134-2027-01-01-aquarius-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/134-2027-01-01-aquarius-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-01",
@@ -1156,7 +1156,7 @@
       "assets": [
         "frontend/media/memes-light/135-2027-01-02-pisces-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/135-2027-01-02-pisces-daily/caption-carousel.txt"
     },
     {
       "key": "astro/event-2027-01-jupiter-chiron",
@@ -1170,7 +1170,7 @@
         "frontend/media/astro/event-2027-01-jupiter-chiron/c5.jpg",
         "frontend/media/astro/event-2027-01-jupiter-chiron/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2027-01-jupiter-chiron/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-02",
@@ -1197,7 +1197,7 @@
       "assets": [
         "frontend/media/memes-light/136-2027-01-03-aries-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/136-2027-01-03-aries-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-03",
@@ -1223,7 +1223,7 @@
         "frontend/media/lunars-2027/01-2027-01-04/c8.jpg",
         "frontend/media/lunars-2027/01-2027-01-04/c9.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/lunars-2027/01-2027-01-04/caption-carousel.txt"
     },
     {
       "key": "memes-light/137-2027-01-04-taurus-daily",
@@ -1232,7 +1232,7 @@
       "assets": [
         "frontend/media/memes-light/137-2027-01-04-taurus-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/137-2027-01-04-taurus-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-04",
@@ -1250,7 +1250,7 @@
       "assets": [
         "frontend/media/memes-light/138-2027-01-05-gemini-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/138-2027-01-05-gemini-daily/caption-carousel.txt"
     },
     {
       "key": "astro/event-2027-01-chiron-direct",
@@ -1264,7 +1264,7 @@
         "frontend/media/astro/event-2027-01-chiron-direct/c5.jpg",
         "frontend/media/astro/event-2027-01-chiron-direct/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2027-01-chiron-direct/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-05",
@@ -1282,7 +1282,7 @@
       "assets": [
         "frontend/media/memes-light/139-2027-01-06-cancer-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/139-2027-01-06-cancer-daily/caption-carousel.txt"
     },
     {
       "key": "astro/event-2027-01-venus-sagittarius",
@@ -1296,7 +1296,7 @@
         "frontend/media/astro/event-2027-01-venus-sagittarius/c5.jpg",
         "frontend/media/astro/event-2027-01-venus-sagittarius/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2027-01-venus-sagittarius/caption-carousel.txt"
     },
     {
       "key": "astro/event-2027-01-newmoon-capricorn",
@@ -1310,7 +1310,7 @@
         "frontend/media/astro/event-2027-01-newmoon-capricorn/c5.jpg",
         "frontend/media/astro/event-2027-01-newmoon-capricorn/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2027-01-newmoon-capricorn/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-06",
@@ -1328,7 +1328,7 @@
       "assets": [
         "frontend/media/memes-light/140-2027-01-07-leo-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/140-2027-01-07-leo-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-07",
@@ -1346,7 +1346,7 @@
       "assets": [
         "frontend/media/memes-light/141-2027-01-08-virgo-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/141-2027-01-08-virgo-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-08",
@@ -1364,7 +1364,7 @@
       "assets": [
         "frontend/media/memes-light/142-2027-01-09-libra-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/142-2027-01-09-libra-daily/caption-carousel.txt"
     },
     {
       "key": "astro/event-2027-01-mars-retrograde",
@@ -1378,7 +1378,7 @@
         "frontend/media/astro/event-2027-01-mars-retrograde/c5.jpg",
         "frontend/media/astro/event-2027-01-mars-retrograde/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2027-01-mars-retrograde/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-09",
@@ -1405,7 +1405,7 @@
       "assets": [
         "frontend/media/memes-light/143-2027-01-10-scorpio-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/143-2027-01-10-scorpio-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-10",
@@ -1431,7 +1431,7 @@
         "frontend/media/lunars-2027/01-2027-01-11/c8.jpg",
         "frontend/media/lunars-2027/01-2027-01-11/c9.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/lunars-2027/01-2027-01-11/caption-carousel.txt"
     },
     {
       "key": "memes-light/144-2027-01-11-sagittarius-daily",
@@ -1440,7 +1440,7 @@
       "assets": [
         "frontend/media/memes-light/144-2027-01-11-sagittarius-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/144-2027-01-11-sagittarius-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-11",
@@ -1458,7 +1458,7 @@
       "assets": [
         "frontend/media/memes-light/145-2027-01-12-capricorn-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/145-2027-01-12-capricorn-daily/caption-carousel.txt"
     },
     {
       "key": "astro/event-2027-01-mercury-aquarius",
@@ -1472,7 +1472,7 @@
         "frontend/media/astro/event-2027-01-mercury-aquarius/c5.jpg",
         "frontend/media/astro/event-2027-01-mercury-aquarius/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2027-01-mercury-aquarius/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-12",
@@ -1490,7 +1490,7 @@
       "assets": [
         "frontend/media/memes-light/146-2027-01-13-aquarius-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/146-2027-01-13-aquarius-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-13",
@@ -1508,7 +1508,7 @@
       "assets": [
         "frontend/media/memes-light/147-2027-01-14-pisces-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/147-2027-01-14-pisces-daily/caption-carousel.txt"
     },
     {
       "key": "astro/event-2027-01-uranus-neptune",
@@ -1522,7 +1522,7 @@
         "frontend/media/astro/event-2027-01-uranus-neptune/c5.jpg",
         "frontend/media/astro/event-2027-01-uranus-neptune/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2027-01-uranus-neptune/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-14",
@@ -1540,7 +1540,7 @@
       "assets": [
         "frontend/media/memes-light/148-2027-01-15-aries-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/148-2027-01-15-aries-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-15",
@@ -1558,7 +1558,7 @@
       "assets": [
         "frontend/media/memes-light/149-2027-01-16-taurus-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/149-2027-01-16-taurus-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-16",
@@ -1585,7 +1585,7 @@
       "assets": [
         "frontend/media/memes-light/150-2027-01-17-gemini-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/150-2027-01-17-gemini-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-17",
@@ -1611,7 +1611,7 @@
         "frontend/media/lunars-2027/01-2027-01-18/c8.jpg",
         "frontend/media/lunars-2027/01-2027-01-18/c9.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/lunars-2027/01-2027-01-18/caption-carousel.txt"
     },
     {
       "key": "memes-light/151-2027-01-18-cancer-daily",
@@ -1620,7 +1620,7 @@
       "assets": [
         "frontend/media/memes-light/151-2027-01-18-cancer-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/151-2027-01-18-cancer-daily/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-18",
@@ -1638,7 +1638,7 @@
       "assets": [
         "frontend/media/memes-light/152-2027-01-19-leo-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/152-2027-01-19-leo-daily/caption-carousel.txt"
     },
     {
       "key": "astro/event-2027-01-sun-aquarius",
@@ -1652,7 +1652,7 @@
         "frontend/media/astro/event-2027-01-sun-aquarius/c5.jpg",
         "frontend/media/astro/event-2027-01-sun-aquarius/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2027-01-sun-aquarius/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-19",
@@ -1670,7 +1670,7 @@
       "assets": [
         "frontend/media/memes-light/153-2027-01-20-virgo-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/153-2027-01-20-virgo-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/01-aries",
@@ -1693,7 +1693,7 @@
         "frontend/media/forecast-2027-february/01-aries/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/01-aries/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/01-aries/monthly/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-20",
@@ -1711,7 +1711,7 @@
       "assets": [
         "frontend/media/memes-light/154-2027-01-21-libra-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/154-2027-01-21-libra-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/02-taurus",
@@ -1734,7 +1734,7 @@
         "frontend/media/forecast-2027-february/02-taurus/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/02-taurus/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/02-taurus/monthly/caption-carousel.txt"
     },
     {
       "key": "astro/event-2027-01-jupiter-saturn",
@@ -1748,7 +1748,7 @@
         "frontend/media/astro/event-2027-01-jupiter-saturn/c5.jpg",
         "frontend/media/astro/event-2027-01-jupiter-saturn/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2027-01-jupiter-saturn/caption-carousel.txt"
     },
     {
       "key": "astro/event-2027-01-fullmoon-leo",
@@ -1762,7 +1762,7 @@
         "frontend/media/astro/event-2027-01-fullmoon-leo/c5.jpg",
         "frontend/media/astro/event-2027-01-fullmoon-leo/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/astro/event-2027-01-fullmoon-leo/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-21",
@@ -1780,7 +1780,7 @@
       "assets": [
         "frontend/media/memes-light/155-2027-01-22-scorpio-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/155-2027-01-22-scorpio-daily/caption-carousel.txt"
     },
     {
       "key": "signs/11-aquarius",
@@ -1795,7 +1795,7 @@
         "frontend/media/signs/11-aquarius/c6.jpg",
         "frontend/media/signs/11-aquarius/c7.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/signs/11-aquarius/caption-carousel.txt"
     },
     {
       "key": "forecast-2027-february/03-gemini/monthly",
@@ -1809,7 +1809,7 @@
         "frontend/media/forecast-2027-february/03-gemini/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/03-gemini/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/03-gemini/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/03-gemini",
@@ -1836,7 +1836,7 @@
       "assets": [
         "frontend/media/memes-light/156-2027-01-23-sagittarius-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/156-2027-01-23-sagittarius-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/04-cancer",
@@ -1859,7 +1859,7 @@
         "frontend/media/forecast-2027-february/04-cancer/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/04-cancer/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/04-cancer/monthly/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-23",
@@ -1886,7 +1886,7 @@
       "assets": [
         "frontend/media/memes-light/157-2027-01-24-capricorn-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/157-2027-01-24-capricorn-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/05-leo",
@@ -1909,7 +1909,7 @@
         "frontend/media/forecast-2027-february/05-leo/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/05-leo/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/05-leo/monthly/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-24",
@@ -1935,7 +1935,7 @@
         "frontend/media/lunars-2027/01-2027-01-25/c8.jpg",
         "frontend/media/lunars-2027/01-2027-01-25/c9.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/lunars-2027/01-2027-01-25/caption-carousel.txt"
     },
     {
       "key": "memes-light/158-2027-01-25-aquarius-daily",
@@ -1944,7 +1944,7 @@
       "assets": [
         "frontend/media/memes-light/158-2027-01-25-aquarius-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/158-2027-01-25-aquarius-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/06-virgo",
@@ -1967,7 +1967,7 @@
         "frontend/media/forecast-2027-february/06-virgo/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/06-virgo/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/06-virgo/monthly/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-25",
@@ -1985,7 +1985,7 @@
       "assets": [
         "frontend/media/memes-light/159-2027-01-26-pisces-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/159-2027-01-26-pisces-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/07-libra",
@@ -2008,7 +2008,7 @@
         "frontend/media/forecast-2027-february/07-libra/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/07-libra/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/07-libra/monthly/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-26",
@@ -2026,7 +2026,7 @@
       "assets": [
         "frontend/media/memes-light/160-2027-01-27-aries-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/160-2027-01-27-aries-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/08-scorpio",
@@ -2049,7 +2049,7 @@
         "frontend/media/forecast-2027-february/08-scorpio/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/08-scorpio/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/08-scorpio/monthly/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-27",
@@ -2067,7 +2067,7 @@
       "assets": [
         "frontend/media/memes-light/161-2027-01-28-taurus-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/161-2027-01-28-taurus-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/09-sagittarius",
@@ -2090,7 +2090,7 @@
         "frontend/media/forecast-2027-february/09-sagittarius/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/09-sagittarius/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/09-sagittarius/monthly/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-28",
@@ -2108,7 +2108,7 @@
       "assets": [
         "frontend/media/memes-light/162-2027-01-29-gemini-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/162-2027-01-29-gemini-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/10-capricorn",
@@ -2131,7 +2131,7 @@
         "frontend/media/forecast-2027-february/10-capricorn/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/10-capricorn/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/10-capricorn/monthly/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-29",
@@ -2149,7 +2149,7 @@
       "assets": [
         "frontend/media/memes-light/163-2027-01-30-cancer-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/163-2027-01-30-cancer-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/11-aquarius",
@@ -2172,7 +2172,7 @@
         "frontend/media/forecast-2027-february/11-aquarius/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/11-aquarius/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/11-aquarius/monthly/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-30",
@@ -2190,7 +2190,7 @@
       "assets": [
         "frontend/media/memes-light/164-2027-01-31-leo-daily/c1.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/memes-light/164-2027-01-31-leo-daily/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/february-2027/monthly/12-pisces",
@@ -2213,7 +2213,7 @@
         "frontend/media/forecast-2027-february/12-pisces/monthly/c5.jpg",
         "frontend/media/forecast-2027-february/12-pisces/monthly/c6.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/forecast-2027-february/12-pisces/monthly/caption-carousel.txt"
     },
     {
       "key": "astro-january-2027/2027-01-31",
@@ -2239,7 +2239,7 @@
         "frontend/media/lunars-2027/02-2027-02-01/c8.jpg",
         "frontend/media/lunars-2027/02-2027-02-01/c9.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/lunars-2027/02-2027-02-01/caption-carousel.txt"
     },
     {
       "key": "signs/12-pisces",
@@ -2254,7 +2254,7 @@
         "frontend/media/signs/12-pisces/c6.jpg",
         "frontend/media/signs/12-pisces/c7.jpg"
       ],
-      "caption": null
+      "caption": "frontend/media/signs/12-pisces/caption-carousel.txt"
     }
   ]
 }
