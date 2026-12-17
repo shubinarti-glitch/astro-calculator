@@ -339,20 +339,6 @@
       "caption": null
     },
     {
-      "key": "astro/event-2026-12-saturn-direct",
-      "at": "2026-12-19T17:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/event-2026-12-saturn-direct/c1.jpg",
-        "frontend/media/astro/event-2026-12-saturn-direct/c2.jpg",
-        "frontend/media/astro/event-2026-12-saturn-direct/c3.jpg",
-        "frontend/media/astro/event-2026-12-saturn-direct/c4.jpg",
-        "frontend/media/astro/event-2026-12-saturn-direct/c5.jpg",
-        "frontend/media/astro/event-2026-12-saturn-direct/c6.jpg"
-      ],
-      "caption": null
-    },
-    {
       "key": "weekly-zodiac-reels/2026-12-21",
       "at": "2026-12-19T23:00:00+07:00",
       "kind": "reel",
