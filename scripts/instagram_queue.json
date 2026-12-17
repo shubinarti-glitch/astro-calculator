@@ -81,39 +81,11 @@
       "caption": null
     },
     {
-      "key": "astro/event-2026-12-lilith-black-moon",
-      "at": "2026-12-02T17:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c1.jpg",
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c2.jpg",
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c3.jpg",
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c4.jpg",
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c5.jpg",
-        "frontend/media/astro/event-2026-12-lilith-black-moon/c6.jpg"
-      ],
-      "caption": "frontend/media/astro/event-2026-12-lilith-black-moon/caption-carousel.txt"
-    },
-    {
       "key": "memes-light/105-2026-12-03-virgo-daily",
       "at": "2026-12-03T10:00:00+07:00",
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/105-2026-12-03-virgo-daily/c1.jpg"
-      ],
-      "caption": null
-    },
-    {
-      "key": "astro/event-2026-12-venus-scorpio",
-      "at": "2026-12-03T17:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/event-2026-12-venus-scorpio/c1.jpg",
-        "frontend/media/astro/event-2026-12-venus-scorpio/c2.jpg",
-        "frontend/media/astro/event-2026-12-venus-scorpio/c3.jpg",
-        "frontend/media/astro/event-2026-12-venus-scorpio/c4.jpg",
-        "frontend/media/astro/event-2026-12-venus-scorpio/c5.jpg",
-        "frontend/media/astro/event-2026-12-venus-scorpio/c6.jpg"
       ],
       "caption": null
     },
@@ -203,20 +175,6 @@
       "caption": null
     },
     {
-      "key": "astro/event-2026-12-newmoon-sagittarius",
-      "at": "2026-12-08T17:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c1.jpg",
-        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c2.jpg",
-        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c3.jpg",
-        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c4.jpg",
-        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c5.jpg",
-        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c6.jpg"
-      ],
-      "caption": null
-    },
-    {
       "key": "memes-light/111-2026-12-09-pisces-daily",
       "at": "2026-12-09T10:00:00+07:00",
       "kind": "image",
@@ -231,20 +189,6 @@
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/112-2026-12-10-aries-daily/c1.jpg"
-      ],
-      "caption": null
-    },
-    {
-      "key": "astro/event-2026-12-saturn-direct",
-      "at": "2026-12-10T17:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/event-2026-12-saturn-direct/c1.jpg",
-        "frontend/media/astro/event-2026-12-saturn-direct/c2.jpg",
-        "frontend/media/astro/event-2026-12-saturn-direct/c3.jpg",
-        "frontend/media/astro/event-2026-12-saturn-direct/c4.jpg",
-        "frontend/media/astro/event-2026-12-saturn-direct/c5.jpg",
-        "frontend/media/astro/event-2026-12-saturn-direct/c6.jpg"
       ],
       "caption": null
     },
@@ -286,23 +230,6 @@
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/115-2026-12-13-cancer-daily/c1.jpg"
-      ],
-      "caption": null
-    },
-    {
-      "key": "astro/lunar-2026-12-14",
-      "at": "2026-12-13T20:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/lunar-2026-12-14/c1.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c2.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c3.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c4.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c5.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c6.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c7.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c8.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c9.jpg"
       ],
       "caption": null
     },
@@ -352,6 +279,37 @@
       "caption": null
     },
     {
+      "key": "astro/lunar-2026-12-14",
+      "at": "2026-12-17T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/lunar-2026-12-14/c1.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c2.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c3.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c4.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c5.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c6.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c7.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c8.jpg",
+        "frontend/media/astro/lunar-2026-12-14/c9.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/event-2026-12-lilith-black-moon",
+      "at": "2026-12-17T14:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-lilith-black-moon/c1.jpg",
+        "frontend/media/astro/event-2026-12-lilith-black-moon/c2.jpg",
+        "frontend/media/astro/event-2026-12-lilith-black-moon/c3.jpg",
+        "frontend/media/astro/event-2026-12-lilith-black-moon/c4.jpg",
+        "frontend/media/astro/event-2026-12-lilith-black-moon/c5.jpg",
+        "frontend/media/astro/event-2026-12-lilith-black-moon/c6.jpg"
+      ],
+      "caption": "frontend/media/astro/event-2026-12-lilith-black-moon/caption-carousel.txt"
+    },
+    {
       "key": "astro/event-2026-12-winter-solstice",
       "at": "2026-12-17T17:00:00+07:00",
       "kind": "carousel",
@@ -375,11 +333,53 @@
       "caption": null
     },
     {
+      "key": "astro/event-2026-12-venus-scorpio",
+      "at": "2026-12-18T12:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-venus-scorpio/c1.jpg",
+        "frontend/media/astro/event-2026-12-venus-scorpio/c2.jpg",
+        "frontend/media/astro/event-2026-12-venus-scorpio/c3.jpg",
+        "frontend/media/astro/event-2026-12-venus-scorpio/c4.jpg",
+        "frontend/media/astro/event-2026-12-venus-scorpio/c5.jpg",
+        "frontend/media/astro/event-2026-12-venus-scorpio/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/event-2026-12-newmoon-sagittarius",
+      "at": "2026-12-18T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c1.jpg",
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c2.jpg",
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c3.jpg",
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c4.jpg",
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c5.jpg",
+        "frontend/media/astro/event-2026-12-newmoon-sagittarius/c6.jpg"
+      ],
+      "caption": null
+    },
+    {
       "key": "memes-light/121-2026-12-19-capricorn-daily",
       "at": "2026-12-19T10:00:00+07:00",
       "kind": "image",
       "assets": [
         "frontend/media/memes-light/121-2026-12-19-capricorn-daily/c1.jpg"
+      ],
+      "caption": null
+    },
+    {
+      "key": "astro/event-2026-12-saturn-direct",
+      "at": "2026-12-19T17:00:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/astro/event-2026-12-saturn-direct/c1.jpg",
+        "frontend/media/astro/event-2026-12-saturn-direct/c2.jpg",
+        "frontend/media/astro/event-2026-12-saturn-direct/c3.jpg",
+        "frontend/media/astro/event-2026-12-saturn-direct/c4.jpg",
+        "frontend/media/astro/event-2026-12-saturn-direct/c5.jpg",
+        "frontend/media/astro/event-2026-12-saturn-direct/c6.jpg"
       ],
       "caption": null
     },
