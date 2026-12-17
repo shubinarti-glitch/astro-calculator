@@ -279,23 +279,6 @@
       "caption": null
     },
     {
-      "key": "astro/lunar-2026-12-14",
-      "at": "2026-12-17T12:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/astro/lunar-2026-12-14/c1.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c2.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c3.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c4.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c5.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c6.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c7.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c8.jpg",
-        "frontend/media/astro/lunar-2026-12-14/c9.jpg"
-      ],
-      "caption": null
-    },
-    {
       "key": "astro/event-2026-12-lilith-black-moon",
       "at": "2026-12-17T14:00:00+07:00",
       "kind": "carousel",
