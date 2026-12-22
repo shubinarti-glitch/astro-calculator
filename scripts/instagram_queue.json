@@ -1,5 +1,5 @@
 {
-  "media_ref": "8eb8814a75c106a74fd6fb89929dc3ee93e88eb4",
+  "media_ref": "cfcef4081fa0f568f3e74e15990ca1a2f0d7015a",
   "posts": [
     {
       "key": "memes-light/102-2026-11-30-gemini-daily",
@@ -357,54 +357,6 @@
       "caption": "frontend/media/memes-light/122-2026-12-20-aquarius-daily/caption-carousel.txt"
     },
     {
-      "key": "forecast-reels-psalmus-2027/january-2027/monthly/01-aries",
-      "at": "2026-12-20T11:00:00+07:00",
-      "kind": "reel",
-      "assets": [
-        "frontend/media/forecast-reels-psalmus-2027/january-2027/monthly/01-aries/reel.mp4"
-      ],
-      "caption": "frontend/media/forecast-reels-psalmus-2027/january-2027/monthly/01-aries/caption.txt"
-    },
-    {
-      "key": "forecast-2027/01-aries/monthly",
-      "at": "2026-12-20T12:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/forecast-2027/01-aries/monthly/c1.jpg",
-        "frontend/media/forecast-2027/01-aries/monthly/c2.jpg",
-        "frontend/media/forecast-2027/01-aries/monthly/c3.jpg",
-        "frontend/media/forecast-2027/01-aries/monthly/c4.jpg",
-        "frontend/media/forecast-2027/01-aries/monthly/c5.jpg",
-        "frontend/media/forecast-2027/01-aries/monthly/c6.jpg"
-      ],
-      "caption": "frontend/media/forecast-2027/01-aries/monthly/caption-carousel.txt"
-    },
-    {
-      "key": "forecast-2027/01-aries/annual",
-      "at": "2026-12-20T13:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/forecast-2027/01-aries/annual/c1.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c2.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c3.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c4.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c5.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c6.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c7.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c8.jpg"
-      ],
-      "caption": "frontend/media/forecast-2027/01-aries/annual/caption-carousel.txt"
-    },
-    {
-      "key": "forecast-reels-psalmus-2027/annual-2027/01-aries",
-      "at": "2026-12-20T14:00:00+07:00",
-      "kind": "reel",
-      "assets": [
-        "frontend/media/forecast-reels-psalmus-2027/annual-2027/01-aries/reel.mp4"
-      ],
-      "caption": "frontend/media/forecast-reels-psalmus-2027/annual-2027/01-aries/caption.txt"
-    },
-    {
       "key": "astro/lunar-2026-12-21",
       "at": "2026-12-20T20:00:00+07:00",
       "kind": "carousel",
@@ -422,32 +374,6 @@
       "caption": "frontend/media/astro/lunar-2026-12-21/caption-carousel.txt"
     },
     {
-      "key": "forecast-2027/01-aries/annual-corrected",
-      "at": "2026-12-20T22:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/forecast-2027/01-aries/annual/c1.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c2.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c3.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c4.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c5.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c6.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c7.jpg",
-        "frontend/media/forecast-2027/01-aries/annual/c8.jpg"
-      ],
-      "caption": "frontend/media/forecast-2027/01-aries/annual/caption-carousel.txt"
-    },
-    {
-      "key": "forecast-reels-psalmus-2027/annual-2027/01-aries-corrected",
-      "at": "2026-12-20T22:30:00+07:00",
-      "kind": "reel",
-      "assets": [
-        "frontend/media/forecast-reels-psalmus-2027/annual-2027/01-aries/reel.mp4"
-      ],
-      "caption": "frontend/media/forecast-reels-psalmus-2027/annual-2027/01-aries/caption.txt",
-      "after": "forecast-2027/01-aries/annual-corrected"
-    },
-    {
       "key": "memes-light/123-2026-12-21-pisces-daily",
       "at": "2026-12-21T10:00:00+07:00",
       "kind": "image",
@@ -455,54 +381,6 @@
         "frontend/media/memes-light/123-2026-12-21-pisces-daily/c1.jpg"
       ],
       "caption": "frontend/media/memes-light/123-2026-12-21-pisces-daily/caption-carousel.txt"
-    },
-    {
-      "key": "forecast-reels-psalmus-2027/january-2027/monthly/02-taurus",
-      "at": "2026-12-21T11:00:00+07:00",
-      "kind": "reel",
-      "assets": [
-        "frontend/media/forecast-reels-psalmus-2027/january-2027/monthly/02-taurus/reel.mp4"
-      ],
-      "caption": "frontend/media/forecast-reels-psalmus-2027/january-2027/monthly/02-taurus/caption.txt"
-    },
-    {
-      "key": "forecast-2027/02-taurus/monthly",
-      "at": "2026-12-21T12:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/forecast-2027/02-taurus/monthly/c1.jpg",
-        "frontend/media/forecast-2027/02-taurus/monthly/c2.jpg",
-        "frontend/media/forecast-2027/02-taurus/monthly/c3.jpg",
-        "frontend/media/forecast-2027/02-taurus/monthly/c4.jpg",
-        "frontend/media/forecast-2027/02-taurus/monthly/c5.jpg",
-        "frontend/media/forecast-2027/02-taurus/monthly/c6.jpg"
-      ],
-      "caption": "frontend/media/forecast-2027/02-taurus/monthly/caption-carousel.txt"
-    },
-    {
-      "key": "forecast-2027/02-taurus/annual",
-      "at": "2026-12-21T13:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/forecast-2027/02-taurus/annual/c1.jpg",
-        "frontend/media/forecast-2027/02-taurus/annual/c2.jpg",
-        "frontend/media/forecast-2027/02-taurus/annual/c3.jpg",
-        "frontend/media/forecast-2027/02-taurus/annual/c4.jpg",
-        "frontend/media/forecast-2027/02-taurus/annual/c5.jpg",
-        "frontend/media/forecast-2027/02-taurus/annual/c6.jpg",
-        "frontend/media/forecast-2027/02-taurus/annual/c7.jpg",
-        "frontend/media/forecast-2027/02-taurus/annual/c8.jpg"
-      ],
-      "caption": "frontend/media/forecast-2027/02-taurus/annual/caption-carousel.txt"
-    },
-    {
-      "key": "forecast-reels-psalmus-2027/annual-2027/02-taurus",
-      "at": "2026-12-21T14:00:00+07:00",
-      "kind": "reel",
-      "assets": [
-        "frontend/media/forecast-reels-psalmus-2027/annual-2027/02-taurus/reel.mp4"
-      ],
-      "caption": "frontend/media/forecast-reels-psalmus-2027/annual-2027/02-taurus/caption.txt"
     },
     {
       "key": "astro/event-2026-12-sun-capricorn",
@@ -526,29 +404,6 @@
         "frontend/media/memes-light/124-2026-12-22-aries-daily/c1.jpg"
       ],
       "caption": "frontend/media/memes-light/124-2026-12-22-aries-daily/caption-carousel.txt"
-    },
-    {
-      "key": "forecast-reels-psalmus-2027/january-2027/monthly/03-gemini",
-      "at": "2026-12-22T11:00:00+07:00",
-      "kind": "reel",
-      "assets": [
-        "frontend/media/forecast-reels-psalmus-2027/january-2027/monthly/03-gemini/reel.mp4"
-      ],
-      "caption": "frontend/media/forecast-reels-psalmus-2027/january-2027/monthly/03-gemini/caption.txt"
-    },
-    {
-      "key": "forecast-2027/03-gemini/monthly",
-      "at": "2026-12-22T12:00:00+07:00",
-      "kind": "carousel",
-      "assets": [
-        "frontend/media/forecast-2027/03-gemini/monthly/c1.jpg",
-        "frontend/media/forecast-2027/03-gemini/monthly/c2.jpg",
-        "frontend/media/forecast-2027/03-gemini/monthly/c3.jpg",
-        "frontend/media/forecast-2027/03-gemini/monthly/c4.jpg",
-        "frontend/media/forecast-2027/03-gemini/monthly/c5.jpg",
-        "frontend/media/forecast-2027/03-gemini/monthly/c6.jpg"
-      ],
-      "caption": "frontend/media/forecast-2027/03-gemini/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-2027/03-gemini/annual",
