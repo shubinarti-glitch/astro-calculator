@@ -76,7 +76,8 @@
   },
   "forecast-2027/03-gemini/annual": {
     "container_id": "17947512069403947",
-    "status": "publishing"
+    "media_id": "18399169657231525",
+    "status": "published"
   },
   "forecast-2027/03-gemini/monthly": {
     "container_id": "17947499910403947",
