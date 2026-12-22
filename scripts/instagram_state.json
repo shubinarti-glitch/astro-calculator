@@ -74,6 +74,10 @@
     "media_id": "17978075130172534",
     "status": "published"
   },
+  "forecast-2027/03-gemini/annual": {
+    "container_id": "17947512069403947",
+    "status": "publishing"
+  },
   "forecast-2027/03-gemini/monthly": {
     "container_id": "17947499910403947",
     "media_id": "17961631293283291",
