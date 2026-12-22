@@ -1,5 +1,5 @@
 {
-  "media_ref": "65589f7ccd754f7cec6d9a838a51aaaf1c16837d",
+  "media_ref": "8eb8814a75c106a74fd6fb89929dc3ee93e88eb4",
   "posts": [
     {
       "key": "memes-light/102-2026-11-30-gemini-daily",
@@ -565,6 +565,20 @@
         "frontend/media/forecast-2027/03-gemini/annual/c8.jpg"
       ],
       "caption": "frontend/media/forecast-2027/03-gemini/annual/caption-carousel.txt"
+    },
+    {
+      "key": "forecast-2027/03-gemini/monthly-readable-2027",
+      "at": "2026-12-22T13:30:00+07:00",
+      "kind": "carousel",
+      "assets": [
+        "frontend/media/forecast-2027/03-gemini/monthly/c1.jpg",
+        "frontend/media/forecast-2027/03-gemini/monthly/c2.jpg",
+        "frontend/media/forecast-2027/03-gemini/monthly/c3.jpg",
+        "frontend/media/forecast-2027/03-gemini/monthly/c4.jpg",
+        "frontend/media/forecast-2027/03-gemini/monthly/c5.jpg",
+        "frontend/media/forecast-2027/03-gemini/monthly/c6.jpg"
+      ],
+      "caption": "frontend/media/forecast-2027/03-gemini/monthly/caption-carousel.txt"
     },
     {
       "key": "forecast-reels-psalmus-2027/annual-2027/03-gemini",
