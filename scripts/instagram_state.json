@@ -89,6 +89,10 @@
     "media_id": "18119837894157114",
     "status": "published"
   },
+  "forecast-2027/04-cancer/annual": {
+    "container_id": "17947653102403947",
+    "status": "publishing"
+  },
   "forecast-2027/04-cancer/monthly": {
     "container_id": "17947638282403947",
     "media_id": "17950834590379694",
