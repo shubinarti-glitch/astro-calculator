@@ -106,7 +106,8 @@
   },
   "forecast-2027/05-leo/annual": {
     "container_id": "17947776546403947",
-    "status": "publishing"
+    "media_id": "17874185418660891",
+    "status": "published"
   },
   "forecast-2027/05-leo/monthly": {
     "container_id": "17947764927403947",
