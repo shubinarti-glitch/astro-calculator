@@ -114,6 +114,10 @@
     "media_id": "17984532998917294",
     "status": "published"
   },
+  "forecast-2027/06-virgo/annual": {
+    "container_id": "17947924839403947",
+    "status": "publishing"
+  },
   "forecast-2027/06-virgo/monthly": {
     "container_id": "17947917390403947",
     "media_id": "18126460955080209",
