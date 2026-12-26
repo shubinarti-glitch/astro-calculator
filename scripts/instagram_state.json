@@ -131,7 +131,8 @@
   },
   "forecast-2027/07-libra/annual": {
     "container_id": "17948059503403947",
-    "status": "publishing"
+    "media_id": "18121790525118709",
+    "status": "published"
   },
   "forecast-2027/07-libra/monthly": {
     "container_id": "17948053068403947",
