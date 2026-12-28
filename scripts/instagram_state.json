@@ -154,6 +154,10 @@
     "media_id": "18447761410180554",
     "status": "published"
   },
+  "forecast-2027/09-sagittarius/annual": {
+    "container_id": "17948319291403947",
+    "status": "publishing"
+  },
   "forecast-2027/09-sagittarius/monthly": {
     "container_id": "17948312622403947",
     "media_id": "18118854842464215",
