@@ -164,6 +164,10 @@
     "media_id": "18118854842464215",
     "status": "published"
   },
+  "forecast-2027/10-capricorn/annual": {
+    "container_id": "17948447805403947",
+    "status": "publishing"
+  },
   "forecast-2027/10-capricorn/monthly": {
     "container_id": "17948441088403947",
     "media_id": "18135232643310263",
