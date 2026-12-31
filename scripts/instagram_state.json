@@ -186,7 +186,8 @@
   },
   "forecast-2027/12-pisces/annual": {
     "container_id": "17948727081403947",
-    "status": "publishing"
+    "media_id": "17948107749389441",
+    "status": "published"
   },
   "forecast-2027/12-pisces/monthly": {
     "container_id": "17948720586403947",
